@@ -1,0 +1,6 @@
+{
+  "name": "CampusFlow",
+  "description": "A modern student productivity dashboard for managing tasks, lecture notes, notices, and automations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
